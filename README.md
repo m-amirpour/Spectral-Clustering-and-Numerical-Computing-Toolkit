@@ -77,6 +77,6 @@ The goal of this project was to explore the practical applications of linear alg
 
 ## Author
 
-**Amir**
+**Muhammad Mahdi Amirpour**
 
 GitHub: [@m-amirpour](https://github.com/m-amirpour)
